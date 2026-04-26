@@ -1,21 +1,34 @@
-.gradle/
-local.properties
-.DS_Store
-build/
-captures/
-.idea/
-*.iml
-*~
-.weblate
-.kotlin
-*.class
-app/debug/
-app/release/
+```
+# Dependencies
+node_modules/
 
-# vscode / eclipse files
-*.classpath
-*.project
-*.settings
-bin/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.local
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# IDE
 .vscode/
-*.code-workspace
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build artifacts
+dist/
+build/
+target/
+```
